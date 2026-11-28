@@ -1,0 +1,92 @@
+@media (min-width: 48rem) {
+
+  .header-content-container {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+    "logo donate"
+    "nav nav";
+  }
+
+  .header-logo-container {
+    grid-area: logo;
+    width: auto;
+  }
+
+  .header-navigation-container {
+    grid-area: nav;
+    width: auto;
+  }
+
+  .header-donate-container {
+    grid-area: donate;
+    width: auto;
+    margin: 0;
+    align-self: center;
+  }
+
+  .donate-button {
+    padding: 0 2rem;
+  }
+
+  .take-action-content-container,
+  .what-we-do-cards-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem 3rem;
+  }
+
+  .issue-content-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .issue-statistics-container {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-story-container,
+  .featured-event-container,
+  .featured-news-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .newsletter-content-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+  }
+
+  .newsletter-email-input {
+    flex: 1;
+  }
+
+  .footer-content-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  .footer-container {
+    background: #fff;
+    color: #354463;
+  }
+
+  #footer-site-title,
+  .footer-section-heading,
+  #footer-address,
+  #footer-phone,
+  #footer-email,
+  .footer-link-list a,
+  .footer-social-list a,
+  #footer-slogan {
+    color: #354463;
+  }
+}

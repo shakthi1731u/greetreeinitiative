@@ -1,0 +1,539 @@
+@media (min-width: 64rem) {
+
+  .header-container {
+    padding: 1.5rem 11%;
+  }
+
+  .header-content-container {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "logo navigation donate";
+    align-items: center;
+    gap: 2rem;
+  }
+
+  #site-title {
+    font-size: 1.1rem;
+    line-height: 1.2;
+    max-width: 11rem;
+    margin: 0;
+  }
+
+  .header-navigation-container {
+    grid-area: navigation;
+  }
+
+  .navigation-list {
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 2rem;
+    margin: 0;
+  }
+
+  .navigation-item a {
+    font-size: .85rem;
+  }
+
+  .donate-button {
+    font-size: .85rem;
+    min-height: 2.25rem;
+    padding: 0 1.75rem;
+  }
+
+  #hero-issue-label,
+  .take-action-label-container p,
+  .what-we-do-label-container p,
+  .stories-label-container p,
+  .featured-event-label,
+  .news-label {
+    font-size: .7rem;
+    padding: .7rem 1.5rem;
+    margin: 0;
+  }
+
+  .hero-content-container {
+    display: grid;
+    grid-template-columns: 48% 1fr;
+    grid-template-areas:
+    "label slogan"
+    "message slogan";
+    align-items: start;
+    padding: 6rem 11% 7rem;
+  }
+
+  .hero-issue-label-container {
+    grid-area: label;
+    position: relative;
+    justify-content: flex-start;
+    padding-left: 2rem;
+    margin-bottom: -1rem;
+  }
+
+  .hero-message-container {
+    grid-area: message;
+    text-align: left;
+    padding: 3rem 2rem 2.5rem;
+  }
+
+  #hero-heading {
+    font-size: 2rem;
+    line-height: 1.25;
+    margin: 0 0 1.25rem;
+  }
+
+  #hero-description {
+    font-size: .9rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .hero-read-more-link {
+    display: inline-block;
+    font-size: .75rem;
+  }
+
+  .hero-slogan-container {
+    grid-area: slogan;
+    text-align: left;
+    padding: 2.5rem 0 0 12%;
+  }
+
+  #hero-slogan {
+    max-width: 20rem;
+    margin: 0;
+    font-size: 3.5rem;
+    text-transform: uppercase;
+  }
+  
+
+  .take-action-container {
+    position: relative;
+    padding: 5rem 11% 3.5rem;
+  }
+
+  .take-action-label-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    margin: 0;
+    transform: translateY(-50%);
+  }
+
+  .take-action-content-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .take-action-card-heading {
+    font-size: 1.15rem;
+    margin: 0 0 .5rem;
+  }
+
+  .take-action-card-description {
+    font-size: .8rem;
+    margin: 0;
+  }
+
+  .what-we-do-container {
+    padding: 2.5rem 11% 5rem;
+  }
+
+  .what-we-do-label-container {
+    justify-content: flex-start;
+    margin-bottom: 1.5rem;
+  }
+
+  .what-we-do-label-container p {
+    background: #fff;
+    color: #354463;
+  }
+
+  #mission-heading {
+    font-size: 2rem;
+    line-height: 1.3;
+    text-align: left;
+    margin: 0 0 4rem;
+  }
+
+  .what-we-do-cards-container {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+  }
+
+  .what-we-do-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .what-we-do-card-image-container {
+    position: relative;
+    z-index: 1;
+    margin: -1.5rem 0 -1.5rem 1.5rem;
+  }
+
+  .what-we-do-card-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .what-we-do-card-content-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 3rem 1.5rem 2rem;
+  }
+
+  .what-we-do-card-heading {
+    font-size: 1.1rem;
+    margin: 0 0 .75rem;
+  }
+
+  .what-we-do-card-description {
+    font-size: .8rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .what-we-do-card-link {
+    display: inline-flex;
+    align-self: flex-start;
+    margin: auto 0 0;
+    padding: .5rem 1.5rem;
+    background: #c1f7d5;
+    color: #354463;
+    border-radius: 2rem;
+    font-size: .8rem;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .issue-content-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+    padding: 6rem 11%;
+  }
+
+  .issue-message-container {
+    margin-bottom: 0;
+  }
+
+  #issue-heading {
+    font-family: "Flood Std", sans-serif;
+    max-width: 22rem;
+    margin: 0 0 2rem;
+    font-size: 3rem;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+
+  #issue-description {
+    font-size: .9rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .issue-action-link {
+    padding: .6rem 1.5rem;
+    font-size: .85rem;
+  }
+
+  .issue-statistics-container {
+    position: relative;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .issue-statistics-container::before {
+    content: "Did you know?";
+    position: absolute;
+    top: 0;
+    left: 2rem;
+    z-index: 1;
+    padding: .7rem 1.5rem;
+    background: #354463;
+    color: #fff;
+    font-size: .7rem;
+    text-transform: uppercase;
+    transform: translateY(-50%);
+  }
+
+  .issue-stat-card {
+    position: relative;
+    padding: 2rem 5rem 2rem 2rem;
+  }
+
+  .issue-stat-card::before,
+  .issue-stat-card::after {
+    content: "";
+    position: absolute;
+    right: 1.5rem;
+    width: 1.50rem;
+    height: 1.50rem;
+    border-radius: 50%;
+    background-color: #c1f7d5;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 60%;
+  }
+
+  .issue-stat-card::before {
+    top: calc(50% - 1.5rem);
+    background-image: url("../assets/home/iconmonstr-twitter-1@2x.png");
+  }
+
+  .issue-stat-card::after {
+    top: calc(50% + .25rem);
+    background-image: url("../assets/home/iconmonstr-facebook-1.png");
+  }
+
+  .issue-stat-number {
+    font-size: 2rem;
+    font-weight: 400;
+    margin: 0 0 .5rem;
+  }
+
+  .issue-stat-description {
+    font-size: .85rem;
+    margin: 0;
+  }
+
+  .stories-container {
+    padding: 5rem 11% 6rem;
+  }
+
+  .stories-content-container {
+    display: block;
+    position: relative;
+  }
+
+  .stories-label-container {
+    position: absolute;
+    top: 0;
+    left: 58%;
+    z-index: 2;
+    justify-content: flex-start;
+    margin: 0;
+    transform: translateY(-50%);
+  }
+
+  .featured-story-container {
+    grid-template-columns: repeat(12, 1fr);
+  }
+
+  .featured-story-image-container {
+    grid-column: 6 / 13;
+    grid-row: 1;
+  }
+
+  .featured-story-image {
+    aspect-ratio: 1.1;
+  }
+
+  .featured-story-content-container {
+    grid-column: 1 / 7;
+    grid-row: 1;
+    align-self: center;
+    position: relative;
+    z-index: 1;
+    padding: 2.5rem 2rem 3rem;
+  }
+
+  #featured-story-heading {
+    font-size: 1.4rem;
+    margin: 0 0 1rem;
+  }
+
+  #featured-story-description {
+    font-size: .95rem;
+    margin: 0 0 1.5rem;
+  }
+
+  #featured-story-author {
+    margin: 0;
+    font-size: .7rem;
+    letter-spacing: .1rem;
+    text-transform: uppercase;
+  }
+
+  .featured-story-link {
+    position: absolute;
+    top: 100%;
+    left: 2rem;
+    margin-top: 1.5rem;
+    padding: .6rem 1.5rem;
+    font-size: .85rem;
+  }
+
+  .events-container,
+  .news-container {
+    background: #354463;
+  }
+
+  .events-container {
+    padding: 5rem 11% 3rem;
+  }
+
+  .news-container {
+    padding: 3rem 11% 5rem;
+  }
+
+  .events-content-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: stretch;
+    gap: 3rem;
+  }
+
+  #events-heading {
+    font-family: "Flood Std", sans-serif;
+    max-width: 32rem;
+    margin: 0;
+    color: #fff;
+    font-size: 2.5rem;
+    font-style: italic;
+    line-height: 1.2;
+    text-transform: uppercase;
+  }
+
+  .featured-event-container {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .featured-news-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  .featured-event-content-container,
+  .featured-news-content-container {
+    background: transparent;
+    padding: 0;
+  }
+
+  .featured-event-content-container {
+    align-self: start;
+  }
+
+  .featured-event-label,
+  .news-label {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    background: #fff;
+    color: #354463;
+  }
+
+  #featured-event-heading,
+  #featured-news-heading {
+    font-size: 1.8rem;
+    margin: 0 0 1rem;
+  }
+
+  #featured-event-description,
+  #featured-news-description {
+    font-size: .9rem;
+    margin: 0 0 1.5rem;
+  }
+
+  .featured-event-link,
+  .featured-news-link {
+    padding: .6rem 1.5rem;
+    font-size: .85rem;
+  }
+
+  .newsletter-container {
+    padding: 3rem 11%;
+  }
+
+  .newsletter-content-container {
+    flex-direction: row;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .newsletter-text-container {
+    flex: 1;
+    margin-bottom: 0;
+  }
+
+  #newsletter-heading {
+    font-size: 1.1rem;
+    margin: 0 0 .25rem;
+  }
+
+  #newsletter-description {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
+
+  .newsletter-form {
+    flex: 1;
+  }
+
+  .newsletter-email-input,
+  .newsletter-submit-button {
+    padding: .8rem 1.5rem;
+    font-size: .85rem;
+  }
+
+  .footer-container {
+    background: #fff;
+    color: #354463;
+    padding: 3rem 11%;
+  }
+
+  .footer-content-container {
+    grid-template-columns: 1.2fr 1fr 1fr 1fr 1.4fr;
+    gap: 2rem;
+    align-items: start;
+  }
+
+  #footer-site-title,
+  .footer-section-heading,
+  #footer-address,
+  #footer-phone,
+  #footer-email,
+  .footer-link-list a,
+  .footer-social-list a,
+  #footer-slogan {
+    color: #354463;
+  }
+
+  #footer-site-title {
+    max-width: 8rem;
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .footer-section-heading {
+    margin: 0 0 1rem;
+    padding-bottom: .5rem;
+    border-bottom: .0625rem solid #354463;
+    font-size: .65rem;
+    text-transform: uppercase;
+  }
+
+  #footer-address,
+  #footer-phone,
+  #footer-email {
+    margin: 0 0 .25rem;
+    font-size: .75rem;
+  }
+
+  .footer-link-list,
+  .footer-social-list {
+    gap: .25rem;
+    margin: 0;
+    font-size: .75rem;
+  }
+
+  .footer-slogan-container {
+    text-align: right;
+  }
+
+  #footer-slogan {
+    font-family: "Flood Std", sans-serif;
+    margin: 0;
+  }
+
+}
