@@ -343,17 +343,6 @@
     z-index: 0;
   }
 
-  .featured-story-image-container::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: #354463;
-    opacity: .38;
-    mix-blend-mode: color;
-    pointer-events: none;
-  }
-
-
   .featured-story-image {
     display: block;
     width: 100%;
