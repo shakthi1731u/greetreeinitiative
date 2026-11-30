@@ -4,6 +4,10 @@
     object-position: center;
   }
 
+  .events-news-section {
+        background-color: #354463;
+    }
+
   .hero-content-container {
     display: flex;
     flex-direction: column;
@@ -127,6 +131,14 @@
     font-size: .8rem;
     font-weight: bold;
     text-decoration: none;
+  }
+
+  .events-container{
+    background-color: #354463;
+  }
+
+  .news-container{
+    background-color: #354463;
   }
 
   #issue-heading {
