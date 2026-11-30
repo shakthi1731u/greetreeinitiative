@@ -1,11 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Donate</title>
+    <title>Donation</title>
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/style_donation.css">
+    <link rel="stylesheet" href="styles/tablet_donation.css">
+    <link rel="stylesheet" href="styles/desktop_donation.css">
+    <link rel="stylesheet" href="styles/mobile_donation.css">
 </head>
+
 <body>
-    <h1>DONATE</h1>
+    <header>
+        <a href="./index.html">
+            <div class="green-trees-initiative-logo">
+                <h1>The Green</h1>
+                <h1>Trees Initiative</h1>
+            </div>
+        </a>
+    </header>
+    <section class="donation-section">
+        <div class="form-container">
+            <div class="donation-heading">
+                <h3>Give HOPE to those Who need It most</h3>
+            </div>
+
+            <form class="donation-form">
+                <fieldset>
+                    <legend>Your information</legend>
+                    <div class="form-full-name">
+                        <div class="first-name-container lb-in">
+                            <label for="first-name">FIRST NAME</label>
+                            <input type="text" id="first-name" placeholder="First name" />
+                        </div>
+
+                        <div class="last-name-container lb-in">
+                            <label for="last-name">LAST NAME</label>
+                            <input type="text" id="last-name" placeholder="Last name" />
+                        </div>
+                    </div>
+
+                    <div class="form-address">
+                        <div class="street-address-container lb-in">
+                            <label for="street-address">STREET ADDRESS</label>
+                            <input type="text" id="street-address" placeholder="Street address" />
+                        </div>
+
+                        <div class="city-state-zip-container">
+                            <div class="city-address lb-in">
+                                <label for="city">CITY</label>
+                                <input type="text" id="city" placeholder="City name" />
+                            </div>
+
+                            <div class="state-address lb-in">
+                                <label for="state-selector">STATE</label>
+                                <select name="states" id="state-selector">
+                                    <option value="al">AL</option>
+                                    <option value="ny">NY</option>
+                                    <option value="la">LA</option>
+                                    <option value="cn">CN</option>
+                                </select>
+                            </div>
+
+                            <div class="zip-code lb-in">
+                                <label for="zip">ZIP CODE</label>
+                                <input type="text" id="zip" placeholder="Zip code" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="email-container lb-in">
+                        <label for="email">EMAIL ADDRESS</label>
+                        <input type="email" id="email" placeholder="Email address" />
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend id="payment-info">Payment information</legend>
+
+                    <div class="credit-card-container lb-in">
+                        <label for="credit-card-number">CREDIT CARD NUMBER</label>
+                        <input type="email" id="credit-card-number" placeholder="Credit card number" />
+                    </div>
+
+                    <div class="credit-card-expiry-cvv">
+                        <div class="credit-card-expiry lb-in">
+                            <label for="expiry-month">EXPIRATION DATE</label>
+                            <div class="expiry-month-year">
+                                <input type="text" id="expiry-month" placeholder="MM" />
+                                <input type="text" id="expiry-year" placeholder="YYYY" />
+                            </div>
+                        </div>
+
+                        <div class="credit-card-cvv lb-in">
+                            <label for="cvv">SECURITY CODE</label>
+                            <input type="text" id="cvv" placeholder="CVV" />
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="confirm-donation-para">
+                    <p>
+                        Click the button to conﬁrm your donation of $10, recurring
+                        monthly.
+                    </p>
+                </div>
+
+                <div class="payment-and-go-back">
+                    <div class="payment-button">
+                        <button>Process Payment</button>
+                    </div>
+
+
+                    <div class="go-back-link">
+                        <a href="./index.html">Go back</a>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- footer section -->
+    <footer>
+        <div class="containor-footer">
+            <div class="footer-section">
+                <h2>The Green
+                    Trees
+                    Initiative
+                </h2>
+                <ul class="contect-us">
+                    <li id="heading">CONTACT US</li>
+                    <li class="link-hover">123 Anywhere St. Cityname, NY 11206 (123) 456-7890 contact@npo.org</li>
+                </ul>
+                <ul class="follow-us">
+                    <li id="heading">FOLLOW US</li>
+                    <li class="link-hover">Facebook</li>
+                    <li class="link-hover">Twitter</li>
+                    <li class="link-hover">Instagram</li>
+                    <li class="link-hover">Medium</li>
+                </ul>
+                <ul class="learn-more">
+                    <li id="heading">LEARN MORE</li>
+                    <li class="link-hover">The issue</li>
+                    <li class="link-hover">How we help</li>
+                    <li class="link-hover">Get involved</li>
+                    <li class="link-hover">Latest news</li>
+                </ul>
+                <div class="stop-climate-change-footer">
+                    <h1>#stop
+                        climate
+                        change</h1>
+                </div>
+
+            </div>
+
+
+    </footer>
 </body>
+
 </html>

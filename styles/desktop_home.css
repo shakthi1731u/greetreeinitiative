@@ -100,9 +100,9 @@
     max-width: 20rem;
     margin: 0;
     font-size: 3.5rem;
+    font-style: italic;
     text-transform: uppercase;
   }
-  
 
   .take-action-container {
     position: relative;
@@ -163,23 +163,31 @@
   .what-we-do-card {
     display: flex;
     flex-direction: column;
+    position: relative;
   }
 
   .what-we-do-card-image-container {
     position: relative;
     z-index: 1;
-    margin: -1.5rem 0 -1.5rem 1.5rem;
+    width: 100%;
+    margin: 0 0 0 10%;
+    top: 0.5rem;
   }
 
   .what-we-do-card-image {
+    display: block;
+    width: 100%;
     aspect-ratio: 4 / 3;
+    object-fit: cover;
   }
 
   .what-we-do-card-content-container {
     display: flex;
     flex-direction: column;
     flex: 1;
-    padding: 3rem 1.5rem 2rem;
+    position: relative;
+    margin-top: -11.5rem;
+    padding: 13rem 1.5rem 2rem;
   }
 
   .what-we-do-card-heading {
@@ -217,10 +225,10 @@
   }
 
   #issue-heading {
-    font-family: "Flood Std", sans-serif;
     max-width: 22rem;
     margin: 0 0 2rem;
     font-size: 3rem;
+    font-style: italic;
     line-height: 1.1;
     text-transform: uppercase;
   }
@@ -265,8 +273,8 @@
     content: "";
     position: absolute;
     right: 1.5rem;
-    width: 1.50rem;
-    height: 1.50rem;
+    width: 1.25rem;
+    height: 1.25rem;
     border-radius: 50%;
     background-color: #c1f7d5;
     background-repeat: no-repeat;
@@ -276,7 +284,7 @@
 
   .issue-stat-card::before {
     top: calc(50% - 1.5rem);
-    background-image: url("../assets/home/iconmonstr-twitter-1@2x.png");
+    background-image: url("../assets/home/iconmonstr-twitter-1.png");
   }
 
   .issue-stat-card::after {
@@ -315,12 +323,17 @@
   }
 
   .featured-story-container {
+    display: grid;
     grid-template-columns: repeat(12, 1fr);
+    position: relative;
   }
+
 
   .featured-story-image-container {
     grid-column: 6 / 13;
     grid-row: 1;
+    position: relative;
+    z-index: 0;
   }
 
   .featured-story-image {
@@ -383,10 +396,10 @@
   }
 
   #events-heading {
-    font-family: "Flood Std", sans-serif;
     max-width: 32rem;
     margin: 0;
     color: #fff;
+    font-family: "Flood Std", sans-serif;
     font-size: 2.5rem;
     font-style: italic;
     line-height: 1.2;
@@ -394,12 +407,29 @@
   }
 
   .featured-event-container {
-    grid-template-columns: 1.3fr 1fr;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .news-content-container {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    align-items: center;
     gap: 2.5rem;
   }
 
+  .featured-news-image-container {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
   .featured-news-container {
-    grid-template-columns: 1fr 1fr;
+    grid-column: 1;
+    grid-row: 1;
+    display: block;
+    grid-template-columns: none;
     gap: 2.5rem;
     align-items: center;
   }
@@ -410,14 +440,20 @@
     padding: 0;
   }
 
-  .featured-event-content-container {
-    align-self: start;
+  .featured-event-content-container,
+  .featured-news-content-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-self: stretch;
   }
 
   .featured-event-label,
   .news-label {
     display: inline-block;
-    margin-bottom: 1.5rem;
+    align-self: flex-start;
+    margin-bottom: 1.75rem;
+    padding: .6rem 1.5rem;
     background: #fff;
     color: #354463;
   }
@@ -425,17 +461,25 @@
   #featured-event-heading,
   #featured-news-heading {
     font-size: 1.8rem;
-    margin: 0 0 1rem;
+    line-height: 1.3;
+    margin: 0 0 2.25rem;
+  }
+
+  #featured-news-heading {
+    max-width: 15rem;
   }
 
   #featured-event-description,
   #featured-news-description {
-    font-size: .9rem;
-    margin: 0 0 1.5rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin: 0 0 2.5rem;
   }
 
   .featured-event-link,
   .featured-news-link {
+    align-self: flex-start;
+    width: fit-content;
     padding: .6rem 1.5rem;
     font-size: .85rem;
   }
@@ -483,10 +527,18 @@
   }
 
   .footer-content-container {
+    display: grid;
     grid-template-columns: 1.2fr 1fr 1fr 1fr 1.4fr;
+    grid-auto-flow: row;
     gap: 2rem;
     align-items: start;
   }
+
+  .footer-logo-container { grid-column: 1; grid-row: 1; }
+  .footer-contact-container { grid-column: 2; grid-row: 1; }
+  .footer-social-container { grid-column: 3; grid-row: 1; }
+  .footer-links-container { grid-column: 4; grid-row: 1; }
+  .footer-slogan-container { grid-column: 5; grid-row: 1; }
 
   #footer-site-title,
   .footer-section-heading,
@@ -532,8 +584,9 @@
   }
 
   #footer-slogan {
-    font-family: "Flood Std", sans-serif;
     margin: 0;
+    font-size: 1.1rem;
+    font-style: italic;
   }
 
 }

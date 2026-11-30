@@ -1,0 +1,315 @@
+@font-face {
+    font-family: "Flood Std";
+    src: url("../assets/fonts/Flood Std Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    font-family: Helvetica, Arial, sans-serif;
+    color: #354463;
+}
+
+header {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+.header-containor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.logo-box-green-trees a {
+    text-decoration: none;
+    color: #354463;
+}
+.logo-box-green-trees h1 {
+    margin: 0;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.navigation_box ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.navigation_box a {
+    text-decoration: none;
+    color: #354463;
+}
+.link-hover a,
+.link-hover {
+    transition: color 0.2s ease;
+}
+.link-hover:hover a,
+.link-hover:hover {
+    color: #55705c;
+}
+.donate_button_container {
+    flex-shrink: 0;
+}
+#donate_button {
+    border: 0;
+    border-radius: 100px;
+    background-color: #c1f7d5;
+    color: #354463;
+    font-weight: 700;
+    cursor: pointer;
+}
+.hover-btn:hover,
+#donate_button:hover,
+.subscribe-btn:hover {
+    filter: brightness(0.96);
+}
+
+.page1 {
+    position: relative;
+    box-sizing: border-box;
+    background-image: url("../assets/about-us/annie-spratt-427339-unsplash.png");
+    background-size: cover;
+    background-position: center;
+}
+.stop_climate_change_box h1 {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Flood Std", Helvetica, sans-serif;
+    font-weight: 400;
+    line-height: 1.08;
+}
+.issue_container {
+    position: relative;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+.issue_box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #354463;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 0.56px;
+}
+.issue_msg_box h2 {
+    margin: 0;
+    color: #354463;
+    font-weight: 700;
+}
+.mission-and-values-containor {
+    background-color: #354463;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+.label {
+    width: fit-content;
+    background-color: #ffffff;
+    color: #354463;
+    text-align: center;
+    letter-spacing: 0.56px;
+    font-size: 0.875rem;
+    font-weight: 400;
+}
+.misssion-and-values-label,
+.our-team-label,
+.our-impact-label {
+    background-color: #ffffff;
+    color: #354463;
+}
+.mission-msg-box {
+    font-weight: 700;
+}
+.mission-list-containor {
+    display: grid;
+}
+.mission-list {
+    min-width: 0;
+}
+.mission-logo img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+}
+.mission-list h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 1.75rem;
+    line-height: 1.2;
+}
+.mission-list p {
+    margin: 10px 0 0;
+    color: #ffffff;
+    font-weight: 300;
+    line-height: 1.45;
+}
+.our-team-section,
+.our-impection-section {
+    box-sizing: border-box;
+}
+.our-team-msg h2,
+.our-team-msg p {
+    margin: 0;
+}
+.our-team-msg h2 {
+    font-weight: 700;
+}
+.our-team-msg p {
+    font-weight: 300;
+    line-height: 1.5;
+}
+.team-list-containor {
+    display: grid;
+}
+.team-list {
+    min-width: 0;
+}
+.team-member-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.name p {
+    margin: 0;
+    font-weight: 300;
+}
+.our-impact-msg {
+    font-weight: 700;
+}
+.impact-list-containor {
+    display: grid;
+}
+.impact-list h2 {
+    margin: 0;
+    color: #354463;
+    font-weight: 700;
+}
+.impact-list p {
+    margin: 0;
+    color: #354463;
+    font-weight: 300;
+}
+.save-the-future-section {
+    box-sizing: border-box;
+    background-color: #354463;
+    color: #ffffff;
+}
+.save-thefuture-section-msg {
+    margin: 0;
+    font-weight: 700;
+}
+.arrow-btn img {
+    display: block;
+    max-width: 100%;
+}
+.action-card-containor {
+    display: grid;
+}
+.action-card {
+    position: relative;
+    min-width: 0;
+    background-color: #ffffff;
+    color: #354463;
+}
+.year-label {
+    position: absolute;
+    z-index: 1;
+    background-color: #f2f4f6;
+    color: #354463;
+}
+.img-containor img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.text-box h2 {
+    margin: 0;
+    font-weight: 700;
+}
+.text-box p {
+    margin: 0;
+    font-weight: 300;
+    line-height: 1.5;
+}
+.text-box button {
+    border: 0;
+    border-radius: 100px;
+    background-color: #c1f7d5;
+    color: #354463;
+    font-weight: 700;
+    cursor: pointer;
+}
+.card-bullet-pointer {
+    display: flex;
+    justify-content: center;
+}
+.bullet-points {
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+.containor-7 {
+    background-color: #c1f7d5;
+}
+.subscribe-section h3 {
+    margin: 0;
+    font-weight: 700;
+    color: #354463;
+}
+.email-box input {
+    box-sizing: border-box;
+    border: 1px solid #354463;
+    border-radius: 100px;
+    background-color: #ffffff;
+    color: #354463;
+}
+.subscribe-btn {
+    border: 0;
+    border-radius: 100px;
+    background-color: #354463;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+footer {
+    box-sizing: border-box;
+    background-color: #ffffff;
+    color: #354463;
+}
+.containor-footer {
+    box-sizing: border-box;
+}
+.footer-section {
+    display: grid;
+}
+.footer-section h2 {
+    margin: 0;
+    font-weight: 700;
+}
+.footer-section ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.footer-section ul li {
+    line-height: 1.5;
+}
+.footer-section ul #heading {
+    margin-bottom: 12px;
+    font-weight: 700;
+    letter-spacing: 0.56px;
+}
+.stop-climate-change-footer h1 {
+    margin: 0;
+    font-family: "Flood Std", Helvetica, sans-serif;
+    font-weight: 400;
+    line-height: 1.08;
+}

@@ -1,0 +1,212 @@
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+    .header-containor {
+        padding: 2rem 2.5rem;
+        gap: 2rem;
+    }
+    .navigation_box ul {
+        gap: 2rem;
+    }
+    .navigation_box a {
+        font-size: 0.875rem;
+    }
+    .donate_button_container {
+        margin-left: 1rem;
+    }
+    #donate_button {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+    .page1 {
+        min-height: 34rem;
+        padding: 4rem 3.5rem;
+        background-position: center;
+    }
+    .stop_climate_change_box h1 {
+        width: 18rem;
+        font-size: 4.5rem;
+    }
+    .issue_container {
+        position: absolute;
+        width: 48%;
+        right: 3.5rem;
+        bottom: 3rem;
+        padding: 3.5rem 2.5rem 2.5rem;
+    }
+    .issue_box {
+        padding: 0.625rem 1rem;
+        top: -0.625rem;
+        width: 10rem;
+        font-size: 0.875rem;
+    }
+    .issue_msg_box h2 {
+        font-size: 1.5rem;
+        line-height: 1.3;
+    }
+    .mission-and-values-containor {
+        padding: 4rem 3.5rem;
+    }
+    .misssion-and-values-label {
+        padding: 0.625rem 1rem;
+    }
+    .mission-msg-box {
+        margin: 2rem 0;
+        font-size: 2rem;
+        line-height: 1.35;
+    }
+    .mission-list-containor {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem 2rem;
+    }
+    .mission-logo {
+        margin-bottom: 1rem;
+    }
+    .mission-logo img {
+        max-height: 3.5rem;
+    }
+    .mission-list h1 {
+        font-size: 1.375rem;
+    }
+    .mission-list p {
+        font-size: 0.875rem;
+    }
+    .our-team-section {
+        padding: 4rem 3.5rem;
+    }
+    .our-team-label,
+    .our-impact-label {
+        padding: 0.625rem 1rem;
+    }
+    .our-team-msg {
+        margin: 2rem 0 3rem;
+    }
+    .our-team-msg h2 {
+        font-size: 2.5rem;
+        line-height: 1.25;
+        margin-bottom: 1.25rem;
+    }
+    .our-team-msg p {
+        max-width: 38rem;
+        font-size: 1rem;
+    }
+    .team-list-containor {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+    .team-member-image {
+        height: 15rem;
+    }
+    .name {
+        padding: 0.875rem 0;
+    }
+    .name p {
+        font-size: 0.875rem;
+    }
+    .our-impection-section {
+        padding: 4rem 3.5rem;
+    }
+    .our-impact-msg {
+        margin: 2rem 0 3rem;
+        font-size: 2.25rem;
+        line-height: 1.25;
+        max-width: 42rem;
+    }
+    .impact-list-containor {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem 2rem;
+    }
+    .impact-list h2 {
+        font-size: 3.5rem;
+    }
+    .impact-list p {
+        margin-top: 0.75rem;
+        font-size: 1rem;
+    }
+    .save-the-future-section {
+        padding: 4rem 3.5rem;
+    }
+    .save-thefuture-section-msg {
+        font-size: 2.5rem;
+        line-height: 1.25;
+        max-width: 40rem;
+    }
+    .arrow-btn {
+        margin: 2rem 0;
+    }
+    .arrow-btn img {
+        width: 3rem;
+    }
+    .action-card-containor {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    .action-card {
+        padding-bottom: 1.5rem;
+    }
+    .year-label {
+        top: 1rem;
+        left: 1rem;
+        padding: 0.625rem 1rem;
+    }
+    .img-containor {
+        height: 14rem;
+    }
+    .text-box {
+        padding: 1.5rem;
+    }
+    .text-box h2 {
+        font-size: 1.25rem;
+        line-height: 1.3;
+        margin-bottom: 1rem;
+    }
+    .text-box p {
+        font-size: 0.875rem;
+    }
+    .text-box button {
+        margin-top: 1.5rem;
+        padding: 0.75rem 1.25rem;
+    }
+    .card-bullet-pointer {
+        margin-top: 2rem;
+        gap: 0.75rem;
+    }
+    .bullet-points {
+        width: 0.625rem;
+        height: 0.625rem;
+    }
+    .containor-7 {
+        padding: 3rem 3.5rem;
+    }
+    .subscribe-section h3 {
+        font-size: 1.5rem;
+        max-width: 24rem;
+        line-height: 1.3;
+    }
+    .email-box {
+        display: flex;
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+    .email-box input {
+        flex: 1;
+        padding: 0.875rem 1rem;
+    }
+    .subscribe-btn {
+        padding: 0.875rem 1.5rem;
+    }
+    footer {
+        padding: 3rem 3.5rem;
+    }
+    .footer-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.5rem;
+    }
+    .footer-section h2 {
+        font-size: 1.5rem;
+    }
+    .footer-section ul li {
+        font-size: 0.875rem;
+    }
+    .stop-climate-change-footer h1 {
+        font-size: 3rem;
+    }
+}

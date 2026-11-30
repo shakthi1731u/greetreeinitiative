@@ -1,0 +1,137 @@
+/* Desktop styles: 1024px and wider */
+@media screen and (min-width: 1024px) {
+    .green-trees-initiative-logo > h1 {
+        font-size: 1.75rem;
+        line-height: 2.25rem;
+    }
+
+    .donation-section {
+        padding: 5rem 10rem 8rem;
+        background-image: url("../assets/donation/annie-spratt-427340-unsplash.png");
+        background-position: center;
+        background-size: cover;
+    }
+
+    .form-container {
+        max-width: 100%;
+        display: grid;
+        grid-template-columns: 1.25fr 1fr;
+        column-gap: 2rem;
+    }
+
+    .donation-form {
+        margin: 0;
+        padding: 3.62rem 4rem 4.37rem;
+        width: 100%;
+        order: -1;
+    }
+
+    .donation-heading > h3 {
+        font-size: 4.5rem;
+        line-height: 4.7rem;
+        text-align: start;
+        justify-self: end;
+        max-width: 24rem;
+    }
+
+    legend {
+        font-size: 1.75rem;
+        line-height: 2.25rem;
+    }
+
+    label {
+        font-size: 0.87rem;
+    }
+
+    input,
+    select {
+        font-size: 1.25rem;
+        padding-top: 0.81rem;
+        padding-bottom: 0.93rem;
+    }
+
+    .confirm-donation-para {
+        font-size: 1.75rem;
+        line-height: 2.25rem;
+        max-width: 100%;
+    }
+
+    .payment-and-go-back {
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 2.81rem;
+    }
+
+    .go-back-link {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .go-back-link > a {
+        font-size: 1rem;
+    }
+
+    .payment-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 0;
+    }
+
+    .payment-button > button {
+        font-size: 1.37rem;
+        min-width: 16rem;
+        padding: 0.93rem 0.5rem 0.87rem;
+    }
+
+    .containor-footer {
+        padding: 0;
+        display: block;
+    }
+
+    .footer-section {
+        padding: 7.12rem 10rem 8.75rem;
+        max-width: 100%;
+        grid-template-columns: 1fr 0.7fr 0.7fr 0.7fr 1fr;
+        grid-template-rows: 1fr;
+        column-gap: 1.5rem;
+    }
+
+    .footer-section > h2 {
+        font-size: 1.37rem;
+        line-height: 1.75rem;
+        max-width: 10rem;
+    }
+
+    .footer-section > ul {
+        font-size: 0.87rem;
+        line-height: 1.25rem;
+    }
+
+    .contect-us > li {
+        max-width: 7.87rem;
+    }
+
+    #heading {
+        border-bottom: 2px solid rgb(53, 68, 99);
+        margin-bottom: 1rem;
+        padding-bottom: 0.56rem;
+        font-size: 0.87rem;
+        line-height: 1.06rem;
+        max-width: 100%;
+    }
+
+
+    .footer-section > ul > li {
+        text-decoration: none;
+    }
+
+    .stop-climate-change-footer {
+        grid-column: 5 / 6;
+        justify-self: end;
+        align-self: start;
+    }
+}

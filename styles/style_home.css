@@ -5,6 +5,21 @@
   font-style: normal;
 }
 
+
+/* Flood Std headings used in the XD design */
+#hero-slogan,
+#issue-heading,
+#events-heading,
+#footer-slogan {
+  font-family: "Flood Std", sans-serif;
+}
+
+#issue-heading,
+#events-heading,
+#footer-slogan {
+  font-style: italic;
+}
+
 * {
   box-sizing: border-box;
   font-family: Helvetica, sans-serif;

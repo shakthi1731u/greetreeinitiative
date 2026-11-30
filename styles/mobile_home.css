@@ -99,8 +99,8 @@
 
   .what-we-do-card-image-container {
     position: relative;
-    z-index: 1;
-    width: 85%;
+    z-index: 2;
+    width: 80%;
     margin: 0 auto;
   }
 
@@ -110,8 +110,10 @@
 
   .what-we-do-card-content-container {
     position: relative;
-    margin-top: -1.75rem;
-    padding: 2.5rem 1.5rem 2rem;
+    width: 100%;
+    box-sizing: border-box;
+    margin: -12rem auto 0;
+    padding: 12.5rem 1.5rem 2rem;
   }
 
   .what-we-do-card-link {
@@ -239,12 +241,12 @@
   }
 
   #footer-site-title {
-    font-size: .9rem;
+    font-size: .7rem;
     line-height: 1.3;
   }
 
   .footer-section-heading {
-    font-size: .7rem;
+    font-size: .45rem;
     margin-bottom: .5rem;
   }
 
@@ -258,13 +260,12 @@
   #footer-address,
   #footer-phone,
   #footer-email {
-    font-size: .65rem;
-    line-height: 1.4;
-    text-decoration: underline;
+    font-size: .4rem;
+    line-height: 1.3;
   }
 
   #footer-slogan {
-    font-family: "Flood Std", sans-serif;
+    font-size: .8rem;
     line-height: 1.4;
   }
 

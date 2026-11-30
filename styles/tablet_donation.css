@@ -1,0 +1,99 @@
+/* Tablet styles: 600px to 1023px */
+@media screen and (min-width: 600px) and (max-width: 1023px) {
+    .green-trees-initiative-logo > h1 {
+        font-size: 1.37rem;
+        line-height: 1.75rem;
+    }
+
+    .donation-section {
+        padding: 4rem 4rem 5rem;
+        background-image: url("../assets/donation/annie-spratt-427340-unsplash.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .form-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        max-width: 100%;
+    }
+
+    .donation-heading > h3 {
+        font-size: 2.75rem;
+        line-height: 2.87rem;
+        max-width: 32rem;
+    }
+
+    .donation-form {
+        margin-top: 2rem;
+        padding: 3.62rem 4rem 4.37rem;
+    }
+
+    legend {
+        font-size: 1.75rem;
+        line-height: 2.25rem;
+    }
+
+    label {
+        font-size: 0.87rem;
+        line-height: 1.06rem;
+    }
+
+    input,
+    select {
+        padding-top: 0.81rem;
+        padding-bottom: 0.93rem;
+        font-size: 1.25rem;
+    }
+
+    .confirm-donation-para {
+        font-weight: 800;
+        font-size: 1.75rem;
+        line-height: 2.25rem;
+    }
+
+    .payment-button > button {
+        font-size: 1.37rem;
+        min-width: 16rem;
+    }
+
+    .go-back-link > a {
+        font-size: 1rem;
+    }
+
+    .payment-and-go-back {
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 2.81rem;
+    }
+
+    .containor-footer {
+        padding: 3.75rem 4rem 4.62rem;
+    }
+
+    .footer-section {
+        max-width: 100%;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+    }
+
+    .footer-section > h2 {
+        grid-row: 1 / 3;
+        font-size: 1.37rem;
+        line-height: 1.75rem;
+    }
+
+    .contect-us > li {
+        max-width: 7.87rem;
+    }
+
+    .footer-section > .stop-climate-change-footer {
+        grid-column: 3 / 4;
+        font-size: 2.75rem;
+    }
+}

@@ -1,0 +1,4 @@
+/* Mobile-specific styles: up to 599px */
+@media screen and (max-width: 599px) {
+    /* Mobile defaults are defined in style_donation.css. */
+}
