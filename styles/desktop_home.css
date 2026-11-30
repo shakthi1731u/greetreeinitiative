@@ -308,6 +308,8 @@
   }
 
   .stories-content-container {
+    width: 100%;
+    max-width: none;
     display: block;
     position: relative;
   }
@@ -323,57 +325,68 @@
   }
 
   .featured-story-container {
+    width: 100%;
+    max-width: none;
     display: grid;
-    grid-template-columns: repeat(12, 1fr);
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    grid-template-rows: auto;
+    align-items: center;
     position: relative;
   }
 
-
   .featured-story-image-container {
-    grid-column: 6 / 13;
+    grid-column: 2;
     grid-row: 1;
+    width: 100%;
+    min-width: 0;
     position: relative;
     z-index: 0;
   }
 
-  .featured-story-image {
-    aspect-ratio: 1.1;
+  .featured-story-image-container::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #354463;
+    opacity: .38;
+    mix-blend-mode: color;
+    pointer-events: none;
   }
 
+
+  .featured-story-image {
+    display: block;
+    width: 100%;
+    height: 32rem;
+    object-fit: cover;
+    object-position: center;
+  }
+
+
   .featured-story-content-container {
-    grid-column: 1 / 7;
+    grid-column: 1;
     grid-row: 1;
+    width: calc(100% + 4rem);
+    max-width: none;
+    min-width: 0;
     align-self: center;
     position: relative;
     z-index: 1;
-    padding: 2.5rem 2rem 3rem;
-  }
-
-  #featured-story-heading {
-    font-size: 1.4rem;
-    margin: 0 0 1rem;
-  }
-
-  #featured-story-description {
-    font-size: .95rem;
-    margin: 0 0 1.5rem;
-  }
-
-  #featured-story-author {
     margin: 0;
-    font-size: .7rem;
-    letter-spacing: .1rem;
-    text-transform: uppercase;
+    padding: 2.5rem 2rem 3rem;
+    box-sizing: border-box;
+    background-color: #354463;
+    color: #fff;
   }
 
-  .featured-story-link {
-    position: absolute;
-    top: 100%;
-    left: 2rem;
-    margin-top: 1.5rem;
-    padding: .6rem 1.5rem;
-    font-size: .85rem;
+
+  .stories-container,
+  .stories-content-container,
+  .featured-story-container,
+  .featured-story-image-container {
+    background: transparent;
   }
+
 
   .events-container,
   .news-container {
@@ -588,5 +601,9 @@
     font-size: 1.1rem;
     font-style: italic;
   }
+
+  .featured-story-image-container {
+    transform: translateY(10px);
+}
 
 }

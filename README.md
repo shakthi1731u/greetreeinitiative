@@ -1,93 +1,211 @@
-# Green-Tree-Initiative
+# Green Tree Initiative 🌱
 
+A responsive website for a non-profit environmental organization focused on protecting the environment, fighting climate change, and encouraging people to take action for a sustainable future.
 
+The website presents the organization's mission, stories, environmental initiatives, and donation opportunities through a clean and accessible interface.
 
-## Getting started
+## Project Overview
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Green Tree Initiative is a front-end website project built using HTML and CSS. The website is designed to provide information about environmental issues, showcase the organization's work, encourage community participation, and allow visitors to support the cause through donations.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+The project focuses on:
 
-## Add your files
+- Responsive web design
+- Clean and structured HTML
+- CSS layout techniques
+- Mobile-first development
+- Media queries for different screen sizes
+- Reusable styling patterns
+- Organized assets and stylesheets
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+## Pages
 
+### 1. Home — `index.html`
+
+The homepage introduces the organization and its mission.
+
+It contains sections such as:
+
+- Navigation and header
+- Introduction to the organization
+- Environmental mission and goals
+- Featured stories
+- Calls to action
+- Footer and navigation links
+
+### 2. About Us — `aboutus.html`
+
+The About Us page provides more information about the organization, its purpose, and its environmental initiatives.
+
+It helps visitors understand the organization and the work it is doing to make a positive environmental impact.
+
+### 3. Donation — `donation.html`
+
+The donation page allows visitors to learn about supporting the organization and provides a donation form interface.
+
+It contains:
+
+- Donation introduction
+- Donation amount selection
+- Donor information fields
+- Payment information fields
+- Donation form layout
+- Footer
+
+## Technologies Used
+
+- **HTML5** — Structuring website content
+- **CSS3** — Styling and layout
+- **CSS Grid** — Creating structured layouts
+- **Flexbox** — Aligning and distributing elements
+- **Media Queries** — Responsive layouts for mobile, tablet, and desktop
+- **Local Assets** — Images and fonts stored within the project
+
+## Project Structure
+
+```text
+green-tree-initiative/
+│
+├── index.html
+├── aboutus.html
+├── donation.html
+│
+├── assets/
+│   ├── about-us/
+│   ├── donation/
+│   ├── fonts/
+│   └── ...
+│
+├── styles/
+│   ├── reset.css
+│   │
+│   ├── style.css
+│   ├── mobile.css
+│   ├── tablet.css
+│   ├── desktop.css
+│   │
+│   ├── style_aboutus.css
+│   ├── mobile_about.css
+│   ├── tablet_about.css
+│   ├── desktop_about.css
+│   │
+│   ├── style_donation.css
+│   ├── mobile_donation.css
+│   ├── tablet_donation.css
+│   └── desktop_donation.css
+│
+└── README.md
 ```
-cd existing_repo
-git remote add origin https://gitlab.com/mountblue/39.3/shakthivel/green-tree-initiative.git
-git branch -M main
-git push -uf origin main
-```
 
-## Integrate with your tools
+*The structure above represents the project's stylesheet organization; filenames should match the actual files in the repository.*
 
-* [Set up project integrations](https://gitlab.com/mountblue/39.3/shakthivel/green-tree-initiative/-/settings/integrations)
+## Responsive Design
 
-## Collaborate with your team
+The website is designed to adapt to different screen sizes.
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+### Mobile
 
-## Test and Deploy
+- Layouts optimized for smaller screens
+- Stacked content sections
+- Mobile-friendly navigation
+- Readable typography
+- Images adjusted to fit the viewport
 
-Use the built-in continuous integration in GitLab.
+### Tablet
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+- Improved spacing and alignment
+- Adjusted content widths
+- Grid and multi-column layouts where appropriate
+- Better use of available screen space
 
-***
+### Desktop
 
-# Editing this README
+- Wider layouts
+- Multi-column sections
+- Overlapping content and images where required by the design
+- Larger typography and spacing
+- Balanced content positioning
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## CSS Architecture
 
-## Suggestions for a good README
+The project separates styles based on page and viewport size.
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+| Stylesheet | Purpose |
+|---|---|
+| `reset.css` | Resets browser default styles |
+| `style.css` | Base styles for the home page |
+| `mobile.css` | Mobile-specific styles |
+| `tablet.css` | Tablet layout adjustments |
+| `desktop.css` | Desktop layout adjustments |
+| `style_aboutus.css` | Base About Us styles |
+| `mobile_about.css` | Mobile About Us styles |
+| `tablet_about.css` | Tablet About Us styles |
+| `desktop_about.css` | Desktop About Us styles |
+| `style_donation.css` | Base Donation page styles |
+| `mobile_donation.css` | Mobile Donation styles |
+| `tablet_donation.css` | Tablet Donation styles |
+| `desktop_donation.css` | Desktop Donation styles |
 
-## Name
-Choose a self-explaining name for your project.
+The base stylesheets establish the common design, while the viewport-specific stylesheets adjust the layout for different screen sizes.
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+## Assets
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+The `assets/` directory contains resources used throughout the website.
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+It may include:
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+- Images used in different page sections
+- Background images
+- Organization and campaign images
+- Locally downloaded fonts
+- Other visual resources
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+Assets are organized into folders to make them easier to maintain and reference from HTML and CSS.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+## How to Run the Project
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+This is a static front-end project. No backend server or package installation is required to view the pages.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+### Option 1: Open directly
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+1. Clone or download the repository.
+2. Navigate to the project folder.
+3. Open `index.html` in a browser.
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+### Option 2: Use VS Code Live Server
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+1. Open the project folder in VS Code.
+2. Install the **Live Server** extension if it is not already installed.
+3. Right-click `index.html`.
+4. Select **Open with Live Server**.
+
+The website will open in your browser, and changes to the HTML and CSS can be viewed during development.
+
+## Development Goals
+
+The primary goals of this project are:
+
+- Build a complete multi-page website.
+- Practice semantic HTML structure.
+- Develop responsive layouts using CSS.
+- Understand the relationship between HTML structure and CSS styling.
+- Implement layouts using Grid and Flexbox.
+- Organize CSS by page and screen size.
+- Work with local images and font assets.
+- Reproduce a design reference while maintaining a structured codebase.
+
+## Future Improvements
+
+Potential improvements include:
+
+- Adding form validation to the donation form.
+- Integrating a backend for donation processing.
+- Improving accessibility and keyboard navigation.
+- Optimizing images for performance.
+- Adding interactive components using JavaScript.
+- Improving SEO and metadata.
+- Adding more environmental stories and campaign pages.
 
 ## License
-For open source projects, say how it is licensed.
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+This project was developed for learning and front-end development practice. Assets used within the project may belong to their respective owners.
